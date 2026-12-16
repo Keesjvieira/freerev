@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join the Newsletter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-wrapper">
+    <!-- Copywriter Header & Body -->
+    <header class="copy-header">
+      <h1>Check out and read for yourself this biblical revelation that might just blow your mind</h1>
+      <div class="copy-subheader">
+        <p>Note: This revelation is meant to be short and powerful.
+          <p> It is meant for meditation and to be further explored.</p>
+      </div>
+      <div class="copy-body">
+        <p>Get it free today — right away.</p>
+      </div>
+    </header>
+
+    <!-- Centered Signup Form -->
+    <section class="form-wrapper">
+      <form action="https://app.kit.com/forms/10337730/subscriptions" method="post">
+        <!-- Email Field + Opt-in Checkbox -->
+        <div class="field-group">
+          <div class="label-row">
+            <label for="kit-email">Email</label>
+            <span class="tag-label">Required</span>
+          </div>
+          <input type="email" id="kit-email" name="email_address" placeholder="you@example.com" required>
+
+          <div class="checkbox-row">
+          <input type="checkbox" id="kit-optin" name="fields[email_opt_in]" value="yes" checked onclick="return false;" onkeydown="return false;">
+            <label for="kit-optin">Opt-in to receive emails</label>
+          </div>
+        </div>
+
+        <!-- Social Section Header & Body -->
+        <div class="social-intro">
+          <h2>Want a follow?</h2>
+          <p>Enter your social.</p>
+        </div>
+
+        <!-- Social Media Field -->
+        <div class="field-group">
+          <div class="label-row">
+            <label for="kit-social">Social</label>
+            <span class="tag-label">Optional</span>
+          </div>
+          <input type="text" id="kit-social" name="fields[social]" placeholder="@substack, @x, etc.">
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit">Sign me up</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
